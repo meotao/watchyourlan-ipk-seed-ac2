@@ -3,8 +3,11 @@ payload:
   - DOMAIN,api-siri-prod.apple.com
   - DOMAIN,api.groq.com
   - DOMAIN,api.together.xyz
+  - DOMAIN,apple-carry-relay.cloudflare.com
+  - DOMAIN,apple-relay.mask.apple-dns.net
   - DOMAIN,console.groq.com
   - DOMAIN,gspe1-ssl.ls.apple.com
+  - DOMAIN,mask-api.fe2.apple-dns.net
   - DOMAIN,openai-api.arkoselabs.com
   - DOMAIN,ss-cleanup-proxy-prod.us-east-1m.app.apple.com
   - DOMAIN,us5.datadoghq.com
@@ -60,6 +63,7 @@ payload:
   - DOMAIN-SUFFIX,segment.io
   - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,siftscience.com
+  - DOMAIN-SUFFIX,smp-device-content.apple.com
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,stripe.com
   - DOMAIN-SUFFIX,stripe.network
