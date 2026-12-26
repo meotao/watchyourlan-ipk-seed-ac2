@@ -3,6 +3,7 @@ payload:
   - DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
   - DOMAIN,aod-dash-uk-live.akamaized.net
   - DOMAIN,aod-hls-uk-live.akamaized.net
+  - DOMAIN,api.steampowered.com
   - DOMAIN,api.viu.now.com
   - DOMAIN,atv-ps.amazon.com
   - DOMAIN,avodmp4s3ww-a.akamaihd.net
@@ -52,6 +53,8 @@ payload:
   - DOMAIN,play-edge.itunes.apple.com
   - DOMAIN,players.brightcove.net
   - DOMAIN,s3-ap-southeast-1.amazonaws.com
+  - DOMAIN,shared.fastly.steamstatic.com
+  - DOMAIN,store.steampowered.com
   - DOMAIN,theater-kktv.cdn.hinet.net
   - DOMAIN,videos-f.jwpsrv.com
   - DOMAIN,vod-dash-uk-live.akamaized.net
@@ -141,6 +144,7 @@ payload:
   - DOMAIN-SUFFIX,dzcdn.net
   - DOMAIN-SUFFIX,edgedatg.com
   - DOMAIN-SUFFIX,encoretvb.com
+  - DOMAIN-SUFFIX,epicgames.dev
   - DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
   - DOMAIN-SUFFIX,ext-twitch.tv
   - DOMAIN-SUFFIX,fast.com
@@ -225,6 +229,7 @@ payload:
   - DOMAIN-SUFFIX,nflxvideo.net
   - DOMAIN-SUFFIX,nicovideo.jp
   - DOMAIN-SUFFIX,nimg.jp
+  - DOMAIN-SUFFIX,nintendo.com.au
   - DOMAIN-SUFFIX,nivod.tv
   - DOMAIN-SUFFIX,nivodi.tv
   - DOMAIN-SUFFIX,nivodz.com
@@ -250,6 +255,7 @@ payload:
   - DOMAIN-SUFFIX,scdn.co
   - DOMAIN-SUFFIX,seattlespheres.com
   - DOMAIN-SUFFIX,sentry.io
+  - DOMAIN-SUFFIX,sinaapp.com
   - DOMAIN-SUFFIX,skyking.com.tw
   - DOMAIN-SUFFIX,sndcdn.com
   - DOMAIN-SUFFIX,soundcloud.cloud
@@ -258,6 +264,7 @@ payload:
   - DOMAIN-SUFFIX,spotify.com
   - DOMAIN-SUFFIX,spotifycdn.com
   - DOMAIN-SUFFIX,spotifycdn.net
+  - DOMAIN-SUFFIX,steamcommunity.com
   - DOMAIN-SUFFIX,streaks.jp
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,tdesktop.com
@@ -272,6 +279,7 @@ payload:
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,tiktokcdn.com
   - DOMAIN-SUFFIX,tiktokv.com
+  - DOMAIN-SUFFIX,ttmeiju.com
   - DOMAIN-SUFFIX,ttvnw.net
   - DOMAIN-SUFFIX,tv.apple.com
   - DOMAIN-SUFFIX,tvb.com
